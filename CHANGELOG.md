@@ -34,6 +34,10 @@ All notable changes to this project will be documented in this file. From versio
   + If you build from source you'll need to ensure `botan` is present as a dependency.
   + Static builds work as usual, they include the `botan` library.
 
+### Deployment
+
+- Remove the FreeBSD-x86-64 release artifact in favor of the one provided by [FreshPorts](https://www.freshports.org/www/hs-postgrest).
+
 ## [16.6] - 2026-11-16
 
 ### Changes
